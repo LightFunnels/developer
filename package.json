@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/build-llm-docs.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/build-llm-docs.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
@@ -44,7 +46,12 @@
   "devDependencies": {
     "eslint": "8.26.0",
     "eslint-config-next": "13.0.2",
+    "mdast-util-gfm": "^2.0.2",
+    "mdast-util-to-markdown": "^1.5.0",
     "prettier": "^2.7.1",
-    "prettier-plugin-tailwindcss": "^0.1.13"
+    "prettier-plugin-tailwindcss": "^0.1.13",
+    "remark-mdx": "^2.3.0",
+    "remark-parse": "^10.0.2",
+    "unified": "^10.1.2"
   }
 }
