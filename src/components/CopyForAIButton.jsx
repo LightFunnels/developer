@@ -101,12 +101,13 @@ export function CopyForAIButton({ className }) {
       onPointerEnter={() => fetchDocs().catch(() => {})}
       title="Copy the entire Lightfunnels API documentation as Markdown, to paste into ChatGPT, Claude, Cursor or any AI agent"
       className={clsx(
-        'inline-flex items-center gap-1.5 rounded-full py-1 pl-2.5 pr-3 text-sm font-medium ring-1 ring-inset transition',
+        // same look as the site's primary <Button>
+        'inline-flex items-center gap-1.5 rounded-full bg-zinc-900 py-1 pl-2.5 pr-3 text-sm font-medium transition hover:bg-zinc-700 dark:bg-blue-400/10 dark:ring-1 dark:ring-inset dark:ring-blue-400/20 dark:hover:bg-blue-400/10 dark:hover:ring-blue-300',
         state === 'copied'
-          ? 'text-emerald-600 ring-emerald-500/30 dark:text-emerald-400 dark:ring-emerald-400/30'
+          ? 'text-emerald-300 dark:text-emerald-400'
           : state === 'error'
-          ? 'text-rose-600 ring-rose-500/30 dark:text-rose-400 dark:ring-rose-400/30'
-          : 'text-zinc-700 ring-zinc-900/10 hover:bg-zinc-900/2.5 hover:text-zinc-900 dark:text-zinc-400 dark:ring-white/10 dark:hover:bg-white/5 dark:hover:text-white',
+          ? 'text-rose-300 dark:text-rose-400'
+          : 'text-white dark:text-blue-400 dark:hover:text-blue-300',
         className
       )}
     >
